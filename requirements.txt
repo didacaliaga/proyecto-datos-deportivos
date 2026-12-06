@@ -1,0 +1,19 @@
+# Dependencias del proyecto ATD
+# Instalación: pip install -r requirements.txt
+
+# --- Scraping de World Athletics (también en general) ---
+requests
+beautifulsoup4
+pandas
+
+# --- Scraping de RFHE ---
+pprint
+io
+
+# --- Scraping de FEI ---
+selenium
+undetected-chromedriver
+csv
+
+# --- Servidor y cliente ---
+struct
