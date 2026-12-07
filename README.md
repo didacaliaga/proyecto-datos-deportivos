@@ -1,4 +1,4 @@
-# Nombre del proyecto
+# Visualización de datos deportivos
 
 Proyecto de la asignatura **Adquisición y Transmisión de Datos (ATD)** del Grado en Ciencia de Datos (Universitat Politècnica de València).
 
